@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Rent Management System
 
-## Getting Started
+A full-stack web application built to manage apartments, renters, rent agreements, and payments in one place.
+The application helps property owners keep track of rental information, monitor pending rent, import bank statements, and view monthly income through a dashboard.
 
-First, run the development server:
+## Technologies Used
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+**Frontend**
+- Next.js
+- React.js
+- JavaScript
+- HTML & CSS
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**Backend**
+- ASP.NET Core Web API
+- C#
+- Entity Framework Core
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+**Database**
+- Microsoft SQL Server
+- SQL Server Management Studio (SSMS)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**Tools**
+- Visual Studio
+- Visual Studio Code
+- Git & GitHub
+- npm
 
-## Learn More
+## Features
 
-To learn more about Next.js, take a look at the following resources:
+- **Apartment Management** – Add, view, and update apartment details.
+- **Renter Management** – Manage renter information.
+- **Rent Agreement Management** – Manage rental agreements with different rent amounts.
+- **Rent Tracking** – Track rent payments and calculate pending rent.
+- **Bank Statement Import** – Import bank statements using Excel files.
+- **Duplicate Detection** – Check for duplicate transactions during imports.
+- **UPI Payment Matching** – Match UPI transactions with renters using unique payment notes.
+- **Dashboard** – View monthly income, pending rent, and apartment occupancy.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Database
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The application uses Microsoft SQL Server to store and manage data.
+The database includes related tables for:
 
-## Deploy on Vercel
+- Apartments
+- Renters
+- Rent Agreements
+- Bank Statements
+Primary keys and foreign keys are used to maintain relationships between tables.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Author
+
+**Ayaan Daraji**
