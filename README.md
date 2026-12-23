@@ -52,5 +52,7 @@ Primary keys and foreign keys are used to maintain relationships between tables.
 ## Author
 
 **Ayaan Daraji**
-**Link for the backend code:  https://github.com/AyaanDaraji/rent_management-backend**
+
+## Link for the backend code:
+**https://github.com/AyaanDaraji/rent_management-backend**
 
