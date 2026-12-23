@@ -1,0 +1,79 @@
+.Container-RentAggUpdate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Body-RentAggUpdate {
+  width: 360px;
+  margin-top: 20px;
+  padding: 20px;
+  background-color: white;
+  border: 1px solid lightgrey;
+  border-radius: 10px;
+}
+
+.Label-Input-RentAggUpdate {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.Label-Input-RentAggUpdate label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.Label-Input-RentAggUpdate input{
+  padding: 8px;
+  font-size: 15px;
+  border: 1px solid #999;
+  border-radius: 6px;
+  width: 95%;
+}
+.Label-Input-RentAggUpdate select {
+  padding: 8px;
+  font-size: 15px;
+  border: 1px solid #999;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.Update-Btn-RentAgg {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  color: blue;
+  background-color: white;
+  border: 1px solid blue;
+  border-radius: 6px;
+}
+
+.Header_RentAggUpdate {
+  border-bottom: 1px solid #e5e5e3;
+  background-color: white;
+  height: 60px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.Header_RentAggUpdate p {
+  padding-left: 20px;
+  font-weight: 550;
+}
+
+@media (max-width: 480px) {
+  .Body-RentAggUpdate {
+    width: 85%;
+    margin: 12px;
+    padding: 16px;
+  }
+
+  .Header_RentAggUpdate p {
+    padding-left: 12px;
+    font-size: 15px;
+  }
+}

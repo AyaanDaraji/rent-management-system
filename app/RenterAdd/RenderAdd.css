@@ -1,0 +1,101 @@
+.container-RenterAdd {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Header_RenterAdd {
+  border-bottom: 1px solid #e5e5e3;
+  background-color: white;
+  height: 60px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.Header_RenterAdd p {
+  margin: 0;
+  padding-left: 20px;
+  font-weight: 550;
+}
+
+.body-RenterAdd {
+  display: flex;
+  justify-content: space-between;
+  width: 75%;
+  max-width: 100%;
+  margin: 30px 16px;
+  padding: 28px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+}
+
+.Label-Input-AddRenter {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.Label-Input-AddRenter label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.Input-Field-AddRenter{
+  padding: 10px 12px;
+  width: 90%;
+  font-size: 15px;
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.Select-Input-Renter {
+  padding: 10px 12px;
+  font-size: 15px;
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  width: 96%;
+}
+
+.Add-Btn-Renter {
+  width: 96%;
+  margin-top: 23px;
+  padding: 9px;
+  font-size: 16px;
+  font-weight: bold;
+  color: blue;
+  background-color: white;
+  border: 1px solid blue;
+  border-radius: 8px;
+}
+
+.Div1-RenterAdd{
+  margin-left: 10px;
+  width: 50%;
+}
+
+.Div2-RenterAdd{
+  margin-left: 10px;
+  width: 50%;
+}
+
+/* Mobile  */
+@media (max-width: 440px) {
+  .body-RenterAdd{
+   display: flex;
+   flex-direction: column;
+  }
+
+  .Div1-RenterAdd{
+  width: 100%;
+}
+
+.Div2-RenterAdd{
+  width: 100%;
+}
+}

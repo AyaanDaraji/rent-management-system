@@ -1,0 +1,213 @@
+body{
+    margin: 0;
+}
+.Renter-Container{
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Card-List-Renter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.RenterCard {
+  width: 320px;
+  padding: 20px;
+  background-color: white;
+  border-bottom: 2px solid #e5e5e3;
+  border-radius: 10px;
+}
+
+.Row-Renter {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+.Row-Renter span {
+  font-weight: normal;
+}
+
+.Header_Renters{
+  border-bottom: 1px solid #e5e5e3;
+  background-color: white;
+  height: 60px;
+  width: 100%;
+  margin: 0%;
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+}
+
+.Header_Renters p{
+  padding-left: 20px;
+  font-weight:550;
+}
+
+.Add-Renter_Btn{
+  margin-right: 15px;
+  padding: 7px 26px;
+  background-color: white;
+  color: blue;
+  text-decoration: none;
+  border-radius: 8px;
+  border: 1px solid blue;
+}
+
+.UpdateRenter-Link {
+  padding: 5px ;
+  text-align: center;
+  text-decoration: none;
+  color: blue;
+  border: 1px solid blue;
+  border-radius: 6px;
+}
+
+.Header_Renters input{
+  width: 220px;
+  padding: 6px;
+  font-size: 16px;
+  border: 2px solid #e5e5e3;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+
+/* outer table of renter data */
+
+.Renter-data-Container {
+  width: 99.5%;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  margin-top: 10px;
+}
+
+.RenterInfo-Row {
+  display: flex;
+  align-items: center;
+  background-color: #f9fafb;
+  padding-right: 150px;
+  padding-left: 20px;
+  height: 40px!important;
+}
+
+.RenterInfo-Row h3{
+  /*grow & shrink to fill all available space */
+  flex: 1;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.Renter-Table-rows {
+  margin: 5px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #f0f0f0;
+  height: 20px!important;
+}
+.Renter-Table-rows span {
+  flex: 1;
+  font-size: 14px;
+  margin: 8px;
+}
+/* inner table of rent data */
+.Rent-InnerTable {
+  margin: 5px;
+  border: 1px solid grey;
+  border-radius: 8px;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.Rent-InnerTable-Header {
+  padding: 0px 5px;
+  display: flex;
+  align-items: center;
+  background-color: #f9fafb;
+  font-weight: bold;
+  border-bottom: 1px solid #e5e7eb;
+  height: 30px;
+}
+
+.Rent-InnerTable-Header h3{
+  flex: 1;
+  font-size: 13px;
+}
+
+.Rent-InnerTable-Row {
+  padding: 0px 8px;
+  display: flex;
+  border: 1px solid #f0f0f0;
+  height: auto;
+}
+.Rent-InnerTable-Row p {
+  flex: 1;
+  font-size: 12px;
+}
+
+.rents-Link{
+  padding: 5px 10px;
+  color: green;
+  background-color: white;
+  border: 1px solid green;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.Renter-Summary-Row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+  font-size: 13px;
+  background-color: lightgreen;
+  margin-top: 10px;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+@media (max-width: 600px) {
+  .Header_Renters input {
+    width: 100px;
+  }
+ .Add-Renter_Btn {
+    padding: 7px;
+    font-size: 14px;
+  } 
+
+  .RenterInfo-Row {
+    display: none;
+  }
+
+  .Renter-Table-rows {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto !important;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+  }
+
+  .Renter-Table-rows span {
+    margin: 4px;
+    font-size: 14px;
+  }
+
+  .rents-Link{
+    padding: 8px 16px;
+  }
+  .UpdateRenter-Link {
+    padding: 8px 16px;
+  }
+
+  .Renter-Summary-Row {
+    flex-direction: column;
+    gap: 4px;
+  }
+}

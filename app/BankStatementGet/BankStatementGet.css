@@ -1,0 +1,209 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Statement-Container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Header_Statement {
+  border-bottom: 1px solid #e5e5e3;
+  background-color: white;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.Header_Statement p {
+  padding-left: 20px;
+  font-weight: 550;
+}
+
+.StatementData-Container {
+  width: 95%;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.StatementInfo-Row{
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  width: 92.8%;
+  margin-top: 20px;
+  border: 1px solid #e5e7eb;
+  background-color: #f9fafb;
+}
+
+.Statement-Table-rows {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+}
+
+
+.Statement-Table-rows {
+  border: 1px solid #f0f0f0;
+}
+
+.StatementInfo-Row h3 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.Header-Date{
+  width: 110px;
+  font-size: 14px;
+}
+
+.data-Date {
+  width: 110px;
+  font-size: 14px;
+}
+
+.Header-Particulars{
+  flex: 1;
+  font-size: 14px;
+  padding-right: 10px;
+}
+
+.data-Particulars {
+  flex: 1;
+  font-size: 14px;
+  padding-right: 10px;
+}
+
+.Header-Credit{
+  width: 110px;
+  font-size: 14px;
+  text-align: right;
+}
+.data-Credit {
+  width: 110px;
+  font-size: 14px;
+  text-align: right;
+}
+
+.Header-Debit{
+  width: 110px;
+  font-size: 14px;
+  text-align: right;
+  margin-right: 15px;
+}
+
+.data-Debit {
+  width: 110px;
+  font-size: 14px;
+  text-align: right;
+  margin-right: 15px;
+  color: red;
+}
+
+.data-Credit{
+  color: green;
+}
+
+.Import-Statement {
+  width: 92%;
+  margin-top: 20px;
+  padding: 16px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Import-Statement input{
+  border: 1px solid grey;
+  padding: 5px;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.Import-Btn {
+  padding: 8px 16px;
+  font-size: 15px;
+  color: white;
+  background-color: green;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  border: none;
+}
+
+/*Mobile */
+@media (max-width: 600px) {
+
+  .StatementInfo-Row {
+    display: none;
+  }
+  
+  .Import-Statement {
+    margin: 10px;
+    padding: 12px;
+    flex-direction: column;
+    gap: 10px;
+    box-sizing: border-box;
+  }
+
+  .Import-Statement input {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  .Import-Btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  /* List */
+  .StatementData-Container {
+    margin-left: 10px;
+  }
+
+  /* Each transaction card */
+  .Statement-Table-rows {
+    flex-direction: column;
+    align-items: flex-start;
+    box-sizing: border-box;
+    gap: 4px;
+    margin-bottom: 10px;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+  }
+
+  .data-Date,
+  .data-Credit,
+  .data-Debit {
+    width: auto;
+    margin: 0;
+    text-align: left;
+  }
+
+  .data-Particulars {
+    flex: none;
+    width: 100%;
+    font-size: 13px;
+    word-break: break-word;
+  }
+
+  .data-Credit {
+    color: green;
+    font-weight: bold;
+  }
+
+  .data-Debit {
+    color: red;
+    font-weight: bold;
+  }
+
+}

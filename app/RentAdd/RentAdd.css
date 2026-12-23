@@ -1,0 +1,96 @@
+.Form-RentAdd {
+  padding: 20px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Label-Input-AddRent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.Label-Input-AddRent label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.Label-Input-AddRent input{
+  padding: 8px;
+  font-size: 15px;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+
+.Label-Input-AddRent select {
+  padding: 8px;
+  font-size: 15px;
+  border: 1px solid #999;
+  border-radius: 6px;
+}
+
+.Label-Input-AddRent input[type="file"] {
+  padding: 6px;
+  border: 1px dashed #999;
+  background-color: #fafafa;
+  cursor: pointer;
+}
+
+.Label-Input-AddRent input[readonly] {
+  background-color: #f3f4f6;
+  color: #555;
+}
+
+.Add-Btn-Rent {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  color: blue;
+  background-color: white;
+  border: 1px solid blue;
+  border-radius: 6px;
+}
+
+.Header_Rents-Add{
+  border-bottom: 1px solid #e5e5e3;
+  background-color: white;
+  height: 60px;
+  width: 100%;
+  margin: 0%;
+  display: flex;
+  align-items: center;
+}
+
+.Header_Rents-Add p{
+  padding-left: 20px;
+  font-weight:550;
+}
+
+.Form-Img{
+  display: flex;
+  flex-direction: row;
+  border-radius: 10px;
+  margin: 20px;
+  justify-content: center;
+}
+
+.AddRent-Img {
+  background-image: url("https://cdn.pixabay.com/photo/2020/09/19/23/42/architecture-5585737_640.jpg") !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  color: transparent;
+}
+
+/*Mobile */
+@media (max-width: 480px) {
+.AddRent-Img {
+  display: none;
+}
+}

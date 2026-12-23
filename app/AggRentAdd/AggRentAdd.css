@@ -1,0 +1,111 @@
+.Container-RentAggAdd {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Body-RentAggAdd {
+  display: flex;
+  width: 75%;
+  margin: 20px;
+  padding: 28px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+}
+
+.Label-Input-RentAggAdd {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 16px;
+}
+
+.Label-Input-RentAggAdd label {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.Label-Input-RentAggAdd input{
+  padding: 10px;
+  font-size: 15px;
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  width: 95%;
+}
+
+.Label-Input-RentAggAdd select {
+  padding: 10px;
+  font-size: 15px;
+  background-color: white;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.Add-Btn-RentAgg {
+  width: 40%;
+  margin-top: 6px;
+  padding: 9px;
+  font-size: 16px;
+  font-weight: bold;
+  color: blue;
+  background-color: white;
+  border: 1px solid blue;
+  border-radius: 8px;
+}
+
+.Header_RentAggAdd {
+  border-bottom: 1px solid #e5e5e3;
+  background-color: white;
+  height: 60px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.Header_RentAggAdd p {
+  padding-left: 20px;
+  font-weight: 550;
+}
+
+.Div1-RentAggAdd{
+  width: 50%;
+  margin-right: 20px;
+}
+
+.Div2-RentAggAdd{
+  width: 50%;
+  margin-left: 20px;
+}
+
+@media (max-width: 480px) {
+
+  .Header_RentAggAdd p {
+    padding-left: 12px;
+    font-size: 15px;
+  }
+
+  .Body-RentAggAdd{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .Div1-RentAggAdd{
+  width: 100%;
+}
+
+.Div2-RentAggAdd{
+  width: 100%;
+  margin: 0%;
+}
+
+.Add-Btn-RentAgg{
+  margin-top: 20px;
+  width: 100%;
+}
+  
+}

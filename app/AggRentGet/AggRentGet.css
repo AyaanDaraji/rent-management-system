@@ -1,0 +1,151 @@
+.RentAgg-Container {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.Header_RentAgg {
+  border-bottom: 1px solid #e5e5e3;
+  background-color: white;
+  height: 60px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+}
+
+.Header_RentAgg p {
+  padding-left: 20px;
+  font-weight: 550;
+}
+
+.Card-List-RentAgg {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.RentAggCard {
+  width: 220px;
+  padding: 18px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.RentAggCard h3 {
+  margin: 0px;
+  font-size: 18px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.Row-RentAgg {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.Row-RentAgg span {
+  font-weight:100;
+}
+
+.Row-RentAgg-Pending {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.Row-RentAgg-Pending span{
+  color: red;
+}
+
+.Add-RentAgg_Btn {
+  margin-right: 30px;
+  background-color: white;
+  color: blue;
+  text-decoration: none;
+}
+
+.UpdateRentAgg{
+ color: blue;
+}
+
+.Search-RentAgg {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 16px;
+}
+
+.Search-RentAgg input{
+  padding: 8px;
+  font-size: 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.Search-RentAgg select {
+  padding: 7px;
+  font-size: 15px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: white;
+}
+
+.Rent_List-Scroll {
+  max-height: 80px;
+  overflow-y: auto;
+  margin-top: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+}
+
+.RentList-Row {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px;
+  font-size: 13px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.RentList-Btn{
+  padding: 8px;
+  width: 100%;
+  background-color: white;
+  color: blue;
+  border-radius: 8px;
+  border: 1px solid blue;
+}
+
+@media (max-width: 600px) {
+  .RentAggCard {
+    width: 90%;
+  }
+
+  .Search-RentAgg {
+    flex-direction: column;
+  }
+
+  .Header_RentAgg{
+    display: flex;
+    height: 100px;
+  }
+
+  .Header_RentAgg p {
+    padding-left: 12px;
+    font-size: 15px;
+  }
+
+}

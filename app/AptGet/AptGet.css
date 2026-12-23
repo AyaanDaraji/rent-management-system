@@ -1,0 +1,106 @@
+body{
+    margin: 0;
+}
+.Container-Apt{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.Card-List-Apt {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px ;
+}
+
+.AptCard {
+  width: 220px;
+  padding: 18px 20px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.AptCard h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.Row-Apt {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px 0;
+  font-size: 15px;
+  font-weight: bold;
+  color: #374151;
+}
+
+.Row-Apt span {
+  font-weight: normal;
+  color: #111827;
+}
+
+.Row-Apt .Badge-Yes {
+  color: green;
+  background-color: lightcyan;
+  padding: 2px 12px;
+  font-size: 13px;
+  border-radius: 999px;
+}
+
+.Row-Apt .Badge-No {
+  color: red;
+  background-color: rgb(238, 199, 199);
+  padding: 2px 12px;
+  font-size: 13px;
+  border-radius: 999px;
+}
+
+.Header_Apt{
+  border-bottom: 1px solid #e5e5e3;
+  background-color: white;
+  height: 60px;
+  width: 100%;
+  margin: 0%;
+  display: flex;
+  align-items: center;
+  justify-content:space-between;
+}
+
+.Header_Apt p{
+  padding-left: 20px;
+  font-weight:550;
+}
+
+.Add-Apt_Btn{
+  margin-right: 30px;
+  padding: 8px;
+  background-color: white;
+  color: blue;
+  text-decoration: none;
+  border-radius: 8px;
+  border: 1px solid blue;
+}
+
+.Build-Update{
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e5e3;
+  padding: 0%;
+}
+
+/* Mobile  */
+@media (max-width: 440px) {
+  .Card-List-Apt {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .AptCard {
+    width: 100%;
+  }
+}
